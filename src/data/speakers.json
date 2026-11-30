@@ -1271,6 +1271,22 @@
       "speakerIds": [
         "sakari-nahi"
       ]
+    },
+    {
+      "id": "sessionize-169993",
+      "title": "Going Code Mode: the future of MCP servers",
+      "abstract": "This session is a practical case study on testing Cloudflare's Code Mode approach against Azure DevOps MCP.\nCode Mode's promise is simple and very appealing: instead of making the model pick one tool call at a time, let it write a small program that discovers the right surface, chains the calls itself, and returns only the useful result.\nAlong the way, I will cover the recent shift from plain MCP tool calling toward tool search and code-based orchestration, the security implications of running model-written code outside hosted sandboxes, and the architectural lessons I learned while building a working implementation. The goal is to give a realistic picture of where these patterns are genuinely useful, and what kind of tool contract they actually need in practice.\nWhy should you attend?\nAfter this talk, attendees will have a concrete mental model for where MCP starts to hurt and why the industry is moving toward tool search and programmatic tool calling patterns. They will also come away with a much more practical understanding of what Code Mode-like approaches are actually buying you, and why wrapping an MCP server is not always enough when the model cannot see reliable return contracts. Instead of another abstract agent talk, this session gives an Azure-flavored case study with real implementation tradeoffs, plus a working architecture for search, execute, trust boundaries, and sandboxing ideas that attendees can apply to their own systems.",
+      "speakerIds": [
+        "pasi-huuhka"
+      ]
+    },
+    {
+      "id": "sessionize-169992",
+      "title": "The No-Slop Engineer",
+      "abstract": "AI can help you write software faster. It can also help you generate elegant-looking nonsense at industrial scale.\nIn this session, I’ll share the workflow I currently use to make AI-assisted development genuinely useful without letting it turn into slop.\nOver the last years, I’ve tested different models, harnesses, loops, orchestrators, and agent setups, and gradually moved toward a style of working that is less about chasing autonomy and more about keeping context under control, asking better questions, and validating aggressively.\nI’ll walk through the journey: why I standardized on OpenCode as my main harness, how Research - Plan - Implement became the backbone of my workflow, and how I scale the process up and down depending on the task instead of forcing one ritual onto everything. I’ll also cover a newer RPI v2 flow I’m exploring and automating.\nA big part of the talk is about the difference between \"AI helped write code\" and \"AI helped ship correct software.\" I’ll show how I use plans as real handoff artifacts, when I split work into parallel streams, how I use orchestrators versus coding subagents, and why browser verification, tests, review, and concrete acceptance signals matter more than whichever model or harness is currently trending.\nThis is not a universal best-practice talk, but rather a practical field report of how I personally have been able to improve my productivity with these tools.",
+      "speakerIds": [
+        "pasi-huuhka"
+      ]
     }
   ]
 }
