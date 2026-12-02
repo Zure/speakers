@@ -1287,6 +1287,22 @@
       "speakerIds": [
         "pasi-huuhka"
       ]
+    },
+    {
+      "id": "sessionize-198366",
+      "title": "When AI joins the Azure team: magic, mistakes and guardrails",
+      "abstract": "Working with Azure always meant learning its language. Role assignments, diagnostic settings, SKUs, App Services, Bicep, KQL, and error messages that tell you something failed, but not what, why or what to do next. Getting an app to run in the cloud took time, effort and documentation. Or, ideally, an expert to do it for you.\nBut here we are in the age of AI. \"Shall I create a pipeline to deploy that to Azure for you?\" Ask why a deployment failed, and the fix is written for you. But where does AI prove its value, and where does it just make matters worse in a very efficient way?\nIn this keynote we follow an application from its first deployment to its first incident. We'll see which parts of the puzzle have become much easier with GitHub Copilot, Azure Copilot, Claude Code and other agents that work directly in your subscription. Through demo's we will find out where it feels like magic, where it very confidently fixes the wrong thing, and what to put in place before you let it loose in your environment.\nYou'll leave knowing when AI makes a great Azure engineer, when it's an Infrastructure as Code expert, and when you're better off writing that deployment yourself.",
+      "speakerIds": [
+        "barbara-forbes"
+      ]
+    },
+    {
+      "id": "sessionize-183657",
+      "title": "Customizing GitHub Copilot",
+      "abstract": "You already use GitHub Copilot. But out of the box, it barely knows you.\nThis session is about closing that gap. We'll look at the ways Copilot can be shaped to fit how you actually work: custom instructions that stop you from repeating yourself, agents and skills that extend what it can do, and picking the right model for the task instead of defaulting to whatever's on screen.\nThrough live demos, you'll see what changes when Copilot stops being a generic assistant and starts behaving like a coworker who knows your codebase, your conventions, and your standards.\nYou'll walk away with practical knowledge for deciding what to customize, when it's worth the effort, and which tools and models actually earn their place in your workflow.\nLet's stop explaining the same context over and over, and start building an assistant that remembers.",
+      "speakerIds": [
+        "barbara-forbes"
+      ]
     }
   ]
 }
