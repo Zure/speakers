@@ -1303,6 +1303,30 @@
       "speakerIds": [
         "barbara-forbes"
       ]
+    },
+    {
+      "id": "sessionize-199200",
+      "title": "Qubits Are Vectors Too: The Math Behind Quantum Computing",
+      "abstract": "Quantum computing can sound like a strange mix of physics, magic, and very confident people drawing circles on whiteboards. But behind the mystery, qubits are vectors, quantum gates are matrices, and quantum programs are powered by some beautifully weird linear algebra.\nIn this somewhat interactive session, we will take a mathematical deep dive into the foundations of quantum computing and connect them directly to Microsoft Q#. We will explore how qubit states live in Hilbert vector spaces, why the Bloch sphere is more than just a fancy quantum disco ball, and how matrix multiplication describes the operations that change quantum states.\nWe will start with the math and gradually turn it into code. You will see how vectors represent qubit states, how common quantum gates can be written as matrices, and how those gates transform states through linear algebra. Along the way, we will connect the theory to practical Q# examples so the math becomes something you can run, inspect, and experiment with.\nAs a bonus, you will also get a peek behind the curtain at how quantum computer manufacturers create “drivers” or “adapters” that translate mathematical operations from a higher-level quantum programming language into actual quantum operations based on their physical architecture.\nNo magic. No handwaving. No quantum unicorns. Just vectors, matrices, qubits, and a healthy amount of “wait, that actually makes sense.”",
+      "speakerIds": [
+        "johnny-hooyberghs"
+      ]
+    },
+    {
+      "id": "sessionize-199199",
+      "title": "Help! My AI agents promoted me to product owner",
+      "abstract": "Remember when GenAI meant pasting code into a chat window, typing \"make no mistakes\" and hoping for the best? Those were simpler times.\nFast forward to today... we went from autocomplete on steroids, to chatting with our code, to agents that pick up an issue, write the code, open a pull request and then have them reviewed by other agents. Our industry changed more in the last two years than in the twenty years before that. And honestly, I'm still catching up.\nSo I did what any reasonable developer would do. I built my own software factory. With a lot of help from the agents it now manages.\nIt plans work items. It hands them to GitHub Copilot, or to my own agent workers running in containers. It reviews pull requests, and calls in an arbiter when the coder and the reviewer can't agree. It fixes failing builds, records demo videos, and keeps a close eye on how much all of this costs. It has exactly one user: me. And somewhere along the way, it promoted me to product owner. I'm still not sure how I feel about that.\nIn this session, I'll start with the big picture: what GenAI did to software development, and how we got from prompting to agents. Then I'll show you how it changed my own day-to-day workflow. After that, I'll take you on a tour of the factory floor, built with .NET, Azure, Microsoft Foundry, the Microsoft Agent Framework and the GitHub Copilot SDK.\nThis isn't a \"copy my factory\" session. It's a \"steal my ideas\" session. You'll leave with plenty of inspiration to adjust your process, to build your own software factory, or at least a very good excuse to try.\nWill your factory be better than mine? Maybe. Probably.",
+      "speakerIds": [
+        "johnny-hooyberghs"
+      ]
+    },
+    {
+      "id": "sessionize-199198",
+      "title": "Building persistent GenAI Agents at scale with Microsoft Orleans",
+      "abstract": "How many GenAI Agents and LLM's does it take to change a lightbulb?\nGenAI Agents using LLM's are a very hot topic right now, but can we use them in a real business scenario?\nThanks to the open-source SDK called Microsoft Agent Framework, you can seamlessly integrate an LLM-based AI with your own code to perform more complex tasks like sending emails, updating databases, ordering tickets, and much more...\nWith the Agent Framework, you can leverage the same AI orchestration patterns that power Microsoft's Copilots in your own applications.\nAdditionally, GenAI Agents need to be able to perform longer-running tasks and, in many cases, need to keep some form of state throughout a session. Enter to the stage: Microsoft Orleans! Orleans is a cross-platform framework from the Microsoft Research team that helps you to build robust and scalable distributed cloud-native applications using the Virtual Actor Model approach.\nIn this code-heavy session using only .NET, C# and Azure, Johnny will combine the Microsoft Agent Framework and Microsoft Orleans to build persistent GenAI Agents at scale.",
+      "speakerIds": [
+        "johnny-hooyberghs"
+      ]
     }
   ]
 }
