@@ -139,6 +139,13 @@
       "title": "Azure Architect at Zure and Microsoft MVP",
       "bio": "Johnny Hooyberghs is an Azure architect for Zure since 2026 focusing on software and cloud architecture, backend development and a Microsoft Most Valuable Professional for Azure and Developer Technologies since 2020. Prior to joining Involved as a consultant, he has had experience as a consultant since 2014 and developing software for the health-care sector since 2008. Johnny has been passionate about software development using the .NET stack, cloud native development using the Microsoft Azure cloud stack and quantum computing. Johnny has spent 10 years of his free time teaching software development courses for the adult education institute CVO Antwerpen and has been enjoying public speaking these past 6 years. When Johnny is not working, he likes to spend his time on self-education, quantum computing, some casual video gaming, travelling the world and visiting as many theme parks as possible.",
       "photo": "https://cdn.sessionize.com/image/6669-400o400o2-UU6vZJwdw5BwAUoYZ5zJM3.jpg"
+    },
+    {
+      "id": "chris-klug",
+      "name": "Chris Klug",
+      "title": "CEO Zure Sweden",
+      "bio": "Chris Klug has been building software professionally since sometime around 2000, back when .NET was new, CSS was a suggestion, and Roy Fielding’s REST paper had just been published. Since then he has written code for everything from model agencies to online sports betting to professional sail racing, because staying in one industry sounded far too boring.\nHe has been a Microsoft MVP since 2011, which either means he knows a thing or two or that he's got a problem shutting up. Possibly both, but we all know the latter is a given. Today, he is the founder and CEO of Zure Sweden. But being the CEO is mostly a paper thing at the moment, as he still spends most of his days helping clients solve problems and build better systems.\nWhen he is not writing code, Chris is usually geeking out on some form of extreme sport like skydiving, kitesurfing, snowboarding, mountain biking, or wing foiling. He loves learning new things and spends way too much time thinking about weird stuff most people never even notice.",
+      "photo": "https://cdn.sessionize.com/image/537b-400o400o2-3jYsNS5DYG8w5Y7E1V9vwL.jpg"
     }
   ],
   "sessions": [
@@ -1326,6 +1333,110 @@
       "abstract": "How many GenAI Agents and LLM's does it take to change a lightbulb?\nGenAI Agents using LLM's are a very hot topic right now, but can we use them in a real business scenario?\nThanks to the open-source SDK called Microsoft Agent Framework, you can seamlessly integrate an LLM-based AI with your own code to perform more complex tasks like sending emails, updating databases, ordering tickets, and much more...\nWith the Agent Framework, you can leverage the same AI orchestration patterns that power Microsoft's Copilots in your own applications.\nAdditionally, GenAI Agents need to be able to perform longer-running tasks and, in many cases, need to keep some form of state throughout a session. Enter to the stage: Microsoft Orleans! Orleans is a cross-platform framework from the Microsoft Research team that helps you to build robust and scalable distributed cloud-native applications using the Virtual Actor Model approach.\nIn this code-heavy session using only .NET, C# and Azure, Johnny will combine the Microsoft Agent Framework and Microsoft Orleans to build persistent GenAI Agents at scale.",
       "speakerIds": [
         "johnny-hooyberghs"
+      ]
+    },
+    {
+      "id": "sessionize-95002",
+      "title": "ASP.NET Core integration testing 101",
+      "abstract": "There is testing, and then there is testing. Some of it feels like a chore, and some of it just feels like it makes sense.\nWhen I started integration testing my ASP.NET API:s, it felt like one of those things that just made sense! I was able to quickly and easily call an API endpoint, and verify the result. Something that makes my life as a developer a lot easier. And on top of that, it not only gives me confidence that my API works as it should, it also makes sure that any changes I make are backwards compatible. Not to mention that the tests actually become pretty great documentation of how to use the API as well. Giving me all the things tests are supposed to give, but I never really felt like unit tests gave me. It's a win-win-win thing.\nHowever, there are some challenges that we need to address before we end up at this utopia. Things like being able to use a database during the tests. Handling security. Mocking 3rd party dependencies that can't be used during testing. But these are all things that we can overcome.\nIn this talk Chris will show you how to solve these things and set up an easy to use integration testing environment for your ASP.NET Core API:s.",
+      "speakerIds": [
+        "chris-klug"
+      ]
+    },
+    {
+      "id": "sessionize-78700",
+      "title": "Exposing the not-so-secret practices of the cult of DDD",
+      "abstract": "For decades, the followers of the Legend of the Ubiquitous Language, have been successfully implementing software solutions in complex domains. Using the not-so-secret practices outlined by the cult of DDD, they merge the realms of development and business to create understandable and manageable software.\nBut even if these powerful practices aren't secret, they are shrouded in mystery and complex language. Making them tools used almost exclusively by developers who have studied the ancient book of Evans. A book filled with incantations like \"bounded context\", \"value object\" and \"anti-corruption layer\".\nBut that ends today! In this session, we will expose some of the most useful DDD practices for what they are. And we will also show you how they can become powerful tools in your developer toolbelt. Even if you do not want to bend your knee to the craftspeople of old, and spend the rest of your career trying to explain the legend of the ubiquitous language to everyone around you.",
+      "speakerIds": [
+        "chris-klug"
+      ]
+    },
+    {
+      "id": "sessionize-75348",
+      "title": "Stop using Entity Framework as just a DTO provider!",
+      "abstract": "Entity Framework is a great tool to retrieve your data from the database. However, it is also a bit complicated, and requires that you read a bit more than just the \"Getting Started with EF\" page. Unfortunately, this seems to be what most developers do.\nAt least I think that is why I keep seeing people using it to replicating the database structure in their code with DTO:s. This is not the way it was intended to be used. It was intended to persist and retrieve data for you C# object. Not just DTO:s.\nAnd if one more person tells me \"we used a micro-ORM for this project, since it does the same thing as EF but without the complexity\", I will blow a gasket!\nWhy not join me, Chris Klug, for a look at how we can do better? In this talk, I will show you how we can use proper OOP and still use EF to persist and retrieve our objects.",
+      "speakerIds": [
+        "chris-klug"
+      ]
+    },
+    {
+      "id": "sessionize-50813",
+      "title": "Introduction to Actor-based Development with Project Orleans",
+      "abstract": "There are some domains that are really hard to model using your standard n-tier architecture. Domains like real time vehicle tracking, auctions and many IoT scenarios. Sure, they might look easy enough, and “work on my machine”, but when you start throwing some load at it, it can start to crumble quite quickly. And going down the good ol’ “Eventual Consistency Road” isn’t always an option, as consistency is actually important in some cases.\nHowever, these aren’t new problems, and smart people have already created solutions for them. Solutions like the Actor pattern, which solves the problem by using in-memory “actors” to make life simpler. Unfortunately, the Actor pattern introduces another set of challenges. Things like instance proxying, state management, clustering, actor distribution and so on. Topics that most of us don’t feel like solving on our own. Luckily, Microsoft has already built all of this for us, in something they call Project Orleans.\nWhy not join Chris Klug, as he explains how Project Orleans can help you to solve scenarios like the ones described above. It might be worth noting though, that if you like slide heavy presentations with lots of theory and little practice, you should probably stay away. This session uses lots of demos to show you the practicalities of getting started building solutions using Project Orleans, and the features is offers. So please come well rested, and ready for a lot of coding.",
+      "speakerIds": [
+        "chris-klug"
+      ]
+    },
+    {
+      "id": "sessionize-50811",
+      "title": "I'm just trying to keep my head above water",
+      "abstract": "I'm a lucky guy, and I know it! I'm a middle-aged white male with a good job, a great wife, and all of that. Life is pretty good! Or at least it should be...\nThe other side of the story is that I have spent most of my career struggling mentally. I've not only questioned myself professionally since day one, but I have also had to take time off work because I couldn't even get out of bed in the morning. Still, most people around me don't have a clue about my situation. When they find out, they generally go \"What? You? I would never have thought that\"... A response that probably indicates how well I manage to hide it from the world. But I am more and more certain that that is not the right way to handle it...\nI have spent a LOT of time trying to find ways to cope with the struggles in my life. Trying to balance my private life and work. Something that is much harder than it sounds in our industry. And I think we need to talk about it.\nI want to talk about some of the things I have experienced, and some of the things I have done to try and make my life…well…a life for me. I also want to explain how getting a book about living with ADHD from my parents when I was 40 became a life altering experience. Not to mention what I think we as an industry could do to make life better for the people in it.",
+      "speakerIds": [
+        "chris-klug"
+      ]
+    },
+    {
+      "id": "sessionize-35254",
+      "title": "ASP.NET Core Beyond the Basics",
+      "abstract": "There are a lot of “getting started” talks in the ASP.NET Core world, but they won’t take you very far in the real world. What if you already know what the Startup class does, how configuration is handled, and what Kestrel is? Well, that’s where this talk might become interesting.\nInstead of covering the basics of how to get up and running, this talk will have a look at some of the more…how to put it…complex areas of ASP.NET Core. Instead of looking at how you build a basic Hello World website, it looks at things like building custom middlewares and model binders, how we can do URL rewriting and run background tasks. And more!\nWith all the demos to be presented, and the limited amount of time to do it in, there will be no introduction to ASP.NET Core. There will be no “this template includes…”. Instead there will be a quick jump right into the deep end, and a big focus on expanding you knowledge of some of the more advanced abilities built into the framework!",
+      "speakerIds": [
+        "chris-klug"
+      ]
+    },
+    {
+      "id": "sessionize-102385",
+      "title": "Microsoft Web Development Masterclass",
+      "abstract": "The web development area of the Microsoft stack has grown exponentially in the last few years. Supporting more and more business scenarios and offering more and more ways to solve your development needs. However, in this ever-evolving environment, it can be hard to know what you can, and sometimes should be doing. And how to do it.\nIn this one day masterclass, Chris Klug, a Microsoft developer with over 20 years of experience (and 14 MVPs), will show you how you can leverage ASP.NET Core to build large scale business applications. It will be a fast paced walkthrough of topics ranging from the more \"basic\", but really important things, like setting up authentication and authorization, to service communication and reverse proxying. Not to mention some slightly more \"esoteric\" topics like Project Orleans and FastEndpoints. And since developing a multi-service environment often has some \"interesting\", a.k.a annoying, challenges when running locally. It will also cover how you can leverage Docker and .NET Aspire to make this a whole lot easier.\nOn top of that, since very few solutions can do without automated testing, we will also have a quick look at this topic, so that we can make sure that once we deploy it, it is less likely to introduce bugs or regressions.\nDuring the day, you will see how to set up a multi-service application using (among other things)\n- ASP.NET Core MVC and minimal API:s\n- gRPC\n- YARP\n- Entity Framework Core\n- Project Orleans\n- .NET Aspire\n- FastEndpoints\n- Duende Identity Server\n- Azure\n- Docker\n- and more\nThe day is also intended to be as interactive as possible to make sure that you get the information that you need. So, come well-rested, curios and prepared learn and and ask questions.",
+      "speakerIds": [
+        "chris-klug"
+      ]
+    },
+    {
+      "id": "sessionize-146073",
+      "title": "Neo4j for the relational .NET developer",
+      "abstract": "Sometimes modelling your data in a relational database like SQL server is really hard, or awkward. And modelling it in a document database, only makes a lot of sense if the data can be persisted as document without too many relations. But what if you have data that is relational, and awkward to model in a relational database? Well, then a graph database might be the right tool for the job.\nHowever, getting started with graph databases can be a bit daunting if you have only ever worked with SQL server. Especially since most graph databases are so \"far\" away from your standard Microsoft domain.\nBut it really doesn't have to be. Graph databases, like Neo4j, are awesome for a lot of scenarios. So, maybe shying away from using them because of the daunting task of getting started isn't the best solution. And honestly, getting started with Neo4j as a .NET developer, isn't really that complicated.\nIn this talk, you will get the introduction to Neo4j that I wish somebody would have given me a few years ago.\nIn just one hour, you will see how to get Neo4j up and running on your computer. How you connect to it from your .NET application. And how you query it using the Cypher query language. Basically, everything you need to get started with Neo4j. Or...everything you need, to go from zero to Neo4j n00b...",
+      "speakerIds": [
+        "chris-klug"
+      ]
+    },
+    {
+      "id": "sessionize-146522",
+      "title": "Microsoft Web Development in 2026",
+      "abstract": "There are a lot of things going on in the .NET ecosystem, and a lot of it is has to do with the way that we build solutions for the web. However, it can sometimes be tricky to try and stay on top of all the new features, while at the same time try to stay productive at work... That's where this workshop comes in!\nFor two days, Chris Klug, a developer, software architect and public speaker from Sweden, will walk you through some of the most interesting and useful features, tools and technologies in the ASP.NET ecosystem. Including both new features like .NET Aspire and minimal APIS, and some older ones that you might have missed, like Project Orleans and how to do integration testing of ASP.NET projects. It will even cover a few older, \"basic\" things, like authentication and authorization to make sure you understand how they work.\nAnd after you have got a decent introduction to the different technologies, you get to play with them yourself.\nThe goal is to give you an understanding of a wide a set of features and technologies that can help you build the best web-based solution possible.\nDuring the 2 days, you will build a multi-service application using (among other things)\n- ASP.NET Core MVC and minimal API:s\n- gRPC\n- YARP\n- Entity Framework Core\n- Project Orleans\n- .NET Aspire\n- FastEndpoints\n- Duende Identity Server\n- Azure\n- Docker\n- and more\nThe two days are obviously intended to be as interactive as possible to make sure that you get the information that you need. So, come well-rested, curios and prepared learn and and ask questions.",
+      "speakerIds": [
+        "chris-klug"
+      ]
+    },
+    {
+      "id": "sessionize-161602",
+      "title": "ASP.NET Core Authentication - The Dirty Details",
+      "abstract": "Think you understand ASP.NET Core authentication? Adorable. In this session, we’ll peel back the nice, developer-friendly abstractions you normally work with and dive head‑first into the tangled \"stuff\" lurking underneath. We’ll go crawling through handlers, schemes, events, and the various moving parts that somehow work together to decide (how the system decides) who you are and what you can do. This talk won’t just show you _how_ things work, but also _why_ they often work, and why understanding the internals can save you hours of “why is this happening?” therapy.\nExpect a deeply technical (level 300–400) exploration that embraces the weird corners of the authentication pipeline most developers never see. Sure, knowing these details will not change your day to day life, but they will make you a more confident, better equipped developer and maybe even give you a few things to laugh about the next time authentication goes sideways. And if you have ever been trapped in a login loop that felt like the system had decided to gaslight you personally, you will walk away knowing exactly why it happened.",
+      "speakerIds": [
+        "chris-klug"
+      ]
+    },
+    {
+      "id": "sessionize-161643",
+      "title": "From SQL to Cypher: A Tale of Trade Offs and Transformation",
+      "abstract": "This talk is the tale of a journey from a relational data model to a graph based one. It is a story of love, hard won wisdom, and occasional frustration. Some parts were beautifully simple and almost magical, while others quickly turned into the familiar “oh no… EF used to do this for us, didn’t it?” Along the way we will look at the real code and infrastructure that made those moments possible.\nMost of us in the .NET world grow up thinking in tables, keys, and LINQ to Everything. Even if SQL Server and Entity Framework are not everyone’s favourite companions, they are still where many of us end up. So when my team left MS SQL and T-SQL behind and moved to Neo4j and Cypher, it felt like stepping off the relational map into unfamiliar ground armed only with years of C#, a rough sense of direction, and enough confidence to make any reasonable architect uneasy.\nWe will explore the technical pieces we had to build ourselves, the EF features we only discovered we relied on once they disappeared, and the patterns, queries, and pitfalls involved in making Neo4j feel natural in a .NET ecosystem. Some discoveries made us smile. Others made us question our life choices. And yes, there are fewer JOINs down this path, but it comes with a price as always.",
+      "speakerIds": [
+        "chris-klug"
+      ]
+    },
+    {
+      "id": "sessionize-166949",
+      "title": "Everything You Wanted to Know About Azure Auth (But Were Too Afraid to Ask Support About)",
+      "abstract": "Azure Entra ID authentication can feel like a collection of APIs that behave like characters in a sitcom, where each answer immediately raises two more questions. This session cuts through that confusion and gives you a clear mental model of how authentication in Entra ID actually works. We will begin with the core building blocks, including what an app registration is, why enterprise applications exist, and how service principals fit into the picture as the operational identities behind the scenes.\nFrom there we will go looking through the layers of tokens, permissions, and consent, and then continue into more advanced territory. Topics like credential federation, cross tenant application access, and secure automation scenarios will be explored with a mix of conceptual diagrams and real code. You will see a smorgasbord of patterns that come up in real world systems so you can understand how the pieces behave under different conditions.\nIf you have ever tried to understand why an application object lives in one tenant while its service principal shows up in another, wondered how delegated and application permissions actually differ in practice, or simply want to level up your ability to design and debug auth in cloud systems, this talk is for you. You will leave with a deeper understanding of Entra ID, practical insights you can apply immediately, and a clearer picture of how authentication really works across the Microsoft cloud.",
+      "speakerIds": [
+        "chris-klug"
+      ]
+    },
+    {
+      "id": "sessionize-189867",
+      "title": "More Aspire Beyond the Introduction",
+      "abstract": "You have probably seen a bunch of introductions to Aspire. Maybe you have seen talks that go a little deeper. Maybe you have even seen THIS talk. But even if you think you have, you haven't.\nAspire ships features at a pace few Microsoft products have ever matched, so this talk can never sit back and relax. The goal stays the same, though: to show off the coolest and most useful features in the current version of Aspire. The features you'll want to bring back home to improve your existing setup, or to include when you set up your next one.\nThe talk changes from conference to conference and month to month, so you won't know exactly what is included until you leave the talk. But you can count on insights into how Aspire works under the hood, practical tips and tricks, and a lot of code and demos.",
+      "speakerIds": [
+        "chris-klug"
       ]
     }
   ]
